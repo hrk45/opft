@@ -90,9 +90,8 @@ resource "aws_instance" "opf_instance"{
               systemctl start httpd
               systemctl enable httpd
               echo "<h1>Hello from hrk 1 (us-east-1a)</h1>" > /var/www/html/index.html
-                user_data_replace_on_change = true
               EOF
-
+                user_data_replace_on_change = true
   tags = {
     Name = "opf_ec2_1a"
   }
