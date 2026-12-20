@@ -1,5 +1,5 @@
 resource "aws_s3_bucket" "opf_bucket" {
-    bucket = "opf-bucket-terraform-example"
+    bucket_prefix = "opf-bucket-"
     tags = {
         Name = "opf_bucket"
     }
