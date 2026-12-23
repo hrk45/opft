@@ -108,8 +108,10 @@ resource "aws_instance" "opf_instance2"{
               dnf install -y httpd
               systemctl start httpd
               systemctl enable httpd
-              echo "<h1>Hello from Instance 2 (us-east-1b)</h1>" > /var/www/html/index.html
+              echo "<h1>Hello from Instance1 2 (us-east-1b)</h1>" > /var/www/html/index.html
+
               EOF
+                              user_data_replace_on_change = true
 
   tags = {
     Name = "opf_ec2_1b"
